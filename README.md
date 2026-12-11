@@ -4,7 +4,7 @@ Dieses Repository dient ausschließlich der Verteilung freigegebener Programmdat
 
 ## Aktuelle Version herunterladen
 
-Aktuelle Version: **4.2.0** (05.12.2026) – für macOS und Windows mit demselben Funktionsumfang.
+Aktuelle Version: **5.0.0** (11.12.2026) – für macOS und Windows mit derselben Oberfläche und demselben Funktionsumfang.
 
 **Systemvoraussetzungen:** Mac mit Apple-Chip (M1 oder neuer) und macOS 13 (Ventura) oder neuer – Intel-Macs werden nicht unterstützt; 64-Bit-Windows 10 (ab Version 1809) oder Windows 11.
 
@@ -36,6 +36,8 @@ Erscheint nur das Symbol im Dock, aber kein Fenster, wartet die Meldung aus Schr
 
 Seit Version 4.0.0 übernimmt die Anwendung Ausschüsse, Besetzungen und Funktionen automatisch aus dem zentralen, digital unterschriebenen Datenbestand – ohne Anmeldung. Die Bearbeitung ist berechtigten Personen vorbehalten. E-Mail-Adressen sind nur verschlüsselt enthalten und mit einem vertraulich weitergegebenen Freischaltcode lesbar; den Code fragt seit Version 4.1.0 auch der Einrichtungsassistent ab.
 
+Neu in 5.0.0: gemeinsame, neu gestaltete Oberfläche für macOS und Windows im Erscheinungsbild der CDU; Seitenleiste mit laufenden Sitzungen, Sitzungsarchiv (mit Volltextsuche), Wiedervorlagen, Papierkorb und Archivdateien; Wiedervorlagen mit Übernahme früheren Hintergrunds; bedingte und mehrere Empfehlungen je TOP; Abstimmung nach Fraktionen als Tabelle im PDF; Tagesordnung gegliedert in öffentlichen und nicht öffentlichen Teil; neu gestaltetes PDF-Sprecherprotokoll, in dem jede Zeile der Beschlussübersicht zum TOP führt; bessere Unterstützung von Tastatur und Bildschirmlesern. Alle Daten, Einstellungen und Sicherungen bleiben erhalten.
+
 Neu in 4.2.0: Qualitäts- und Komfortversion mit vertrauter Bedienung. Entfernte TOPs mit Inhalt und gelöschte Sitzungen lassen sich aus dem Papierkorb wiederherstellen; kein stilles Überschreiben, wenn eine Sitzung an anderer Stelle geändert wurde; Einladungen werden robuster eingelesen; Versand an den Fraktionsvorstand oder – auf eingerichteten Rechnern – an die gesamte Fraktion; geöffnete Sitzungen lassen sich direkt schließen oder löschen; macOS-Programme tragen eine dauerhaft gleiche Signatur.
 
 Neu in 4.1.4 (Korrekturversion): Startanzeige statt eines leeren Fensters und keine Startwarnung mehr, wenn das Programm bereits bedienbar ist; schnellerer und sicherer Start in iCloud- und OneDrive-Ordnern (vorübergehend nicht erreichbare Dateien werden nie ersetzt); macOS-Updates in iCloud-Ordnern prüfen die Signatur ab dem nächsten Update unabhängig von iCloud-Attributen; keine doppelten Datensicherungen nach Updates; vollständige Updatehistorie im Diagnoseprotokoll; Enthaltungen je Fraktion lassen sich unter macOS wieder bei jeder Fensterbreite eintragen; überarbeitete Abbildungen in Handbuch und Kurzanleitung.
@@ -49,6 +51,8 @@ Neu in 4.1.1 (Korrekturversion): Fenstertitel „Fraktion & Ausschüsse anzeigen
 ## Updates
 
 Installierte Versionen ab 3.5.1 erkennen neue Versionen selbst und installieren sie erst nach Zustimmung – mit Datensicherung vorher und automatischer Rückkehr bei Fehlern. Bis 4.1.2 wird höchstens einmal täglich gesucht, ab 4.1.3 bei jedem Start; sofort geht es über „Einstellungen“ → „Programmupdates“ → „Auf Updates prüfen“.
+
+**Update auf 5.0.0:** wie gewohnt über „Jetzt aktualisieren“; das Programm startet danach von selbst neu (macOS und Windows). Unter macOS kann nach dem Update erneut die Schlüsselbund-Abfrage erscheinen („Immer erlauben“); beim ersten Versand über Apple Mail fragt macOS einmal nach der Freigabe, Mail zu steuern („Erlauben“).
 
 **Windows, Update von 4.1.4 auf 4.2.0 (einmalig):** Nach „Jetzt aktualisieren“ startet das Programm diesmal nicht von selbst neu; eine eventuelle Fehlermeldung mit „OK“ schließen und das Programm innerhalb von etwa zwei Minuten wie gewohnt selbst öffnen – dann ist das Update abgeschlossen. Andernfalls kehrt es zur bisherigen Version zurück und bietet das Update erneut an. Ab 4.2.0 startet es nach Updates wieder von selbst.
 
