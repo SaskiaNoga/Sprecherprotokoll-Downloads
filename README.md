@@ -4,7 +4,7 @@ Dieses Repository dient ausschließlich der Verteilung freigegebener Programmdat
 
 ## Aktuelle Version herunterladen
 
-Aktuelle Version: **5.0.3** (12.12.2026) – für macOS und Windows mit derselben Oberfläche und demselben Funktionsumfang.
+Aktuelle Version: **5.0.4** (12.12.2026) – für macOS und Windows mit derselben Oberfläche und demselben Funktionsumfang.
 
 **Systemvoraussetzungen:** Mac mit Apple-Chip (M1 oder neuer) und macOS 13 (Ventura) oder neuer – Intel-Macs werden nicht unterstützt; 64-Bit-Windows 10 (ab Version 1809) oder Windows 11.
 
@@ -35,6 +35,10 @@ Erscheint nur das Symbol im Dock, aber kein Fenster, wartet die Meldung aus Schr
 ## Stammdaten
 
 Seit Version 4.0.0 übernimmt die Anwendung Ausschüsse, Besetzungen und Funktionen automatisch aus dem zentralen, digital unterschriebenen Datenbestand – ohne Anmeldung. Die Bearbeitung ist berechtigten Personen vorbehalten. E-Mail-Adressen sind nur verschlüsselt enthalten und mit einem vertraulich weitergegebenen Freischaltcode lesbar; den Code fragt seit Version 4.1.0 auch der Einrichtungsassistent ab.
+
+Neu in 5.0.4
+
+Bei „Keine Abstimmung“, „Vertagt“ und „Abgesetzt“ lässt sich pro Abstimmung eine optionale Begründung eingeben. Sie erscheint unter dem Ergebnis in der PDF-Übersicht und im ausführlichen Protokoll.
 
 Neu in 5.0.3
 
