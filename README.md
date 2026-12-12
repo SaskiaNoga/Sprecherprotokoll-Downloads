@@ -4,7 +4,7 @@ Dieses Repository dient ausschließlich der Verteilung freigegebener Programmdat
 
 ## Aktuelle Version herunterladen
 
-Aktuelle Version: **5.0.2** (12.12.2026) – für macOS und Windows mit derselben Oberfläche und demselben Funktionsumfang.
+Aktuelle Version: **5.0.3** (12.12.2026) – für macOS und Windows mit derselben Oberfläche und demselben Funktionsumfang.
 
 **Systemvoraussetzungen:** Mac mit Apple-Chip (M1 oder neuer) und macOS 13 (Ventura) oder neuer – Intel-Macs werden nicht unterstützt; 64-Bit-Windows 10 (ab Version 1809) oder Windows 11.
 
@@ -36,11 +36,11 @@ Erscheint nur das Symbol im Dock, aber kein Fenster, wartet die Meldung aus Schr
 
 Seit Version 4.0.0 übernimmt die Anwendung Ausschüsse, Besetzungen und Funktionen automatisch aus dem zentralen, digital unterschriebenen Datenbestand – ohne Anmeldung. Die Bearbeitung ist berechtigten Personen vorbehalten. E-Mail-Adressen sind nur verschlüsselt enthalten und mit einem vertraulich weitergegebenen Freischaltcode lesbar; den Code fragt seit Version 4.1.0 auch der Einrichtungsassistent ab.
 
-Neu in 5.0.2  
-- Anträge und Abstimmungen lassen sich bei jeder Empfehlungsart ergänzen. Im Ausschuss können Sie die übernommenen Gegenstände unabhängig bearbeiten und spontane Anträge ergänzen.
-- Alle Abstimmungen lassen sich vollständig einklappen. Gesamtstimmen und Fraktionsaufteilungen stehen in einheitlichen Spalten.
-- Die Ergebnisauswahl aus 5.0.0 ist zurück. Gespeicherte Ergebnisse bleiben erhalten. Frühere Bedingungen finden Sie in der jeweiligen Erläuterung.
-- Die PDF-Übersicht zeigt Anträge und Optionen einzeln mit zugehöriger Empfehlung, Ergebnis und Stimmen. Die Detailseiten enthalten die Fraktionsaufteilungen.
+Neu in 5.0.3
+
+- Die Hauptabstimmung bleibt oben. Frühere Optionen erscheinen automatisch als eigenständige Karten.
+- Im Ausschuss stehen acht Ergebnisse zur Auswahl. Uneindeutige Altwerte bleiben erhalten.
+- Die PDF-Übersicht zeigt den TOP einmal und ordnet jedem Antrag Empfehlung, Ergebnis und Stimmen zu.
 
 Neu in 5.0.0: gemeinsame, neu gestaltete Oberfläche für macOS und Windows im Erscheinungsbild der CDU; Seitenleiste mit laufenden Sitzungen, Sitzungsarchiv (mit Volltextsuche), Wiedervorlagen, Papierkorb und Archivdateien; Wiedervorlagen mit Übernahme früheren Hintergrunds; bedingte und mehrere Empfehlungen je TOP; Abstimmung nach Fraktionen als Tabelle im PDF; Tagesordnung gegliedert in öffentlichen und nicht öffentlichen Teil; neu gestaltetes PDF-Sprecherprotokoll, in dem jede Zeile der Beschlussübersicht zum TOP führt; bessere Unterstützung von Tastatur und Bildschirmlesern. Alle Daten, Einstellungen und Sicherungen bleiben erhalten.
 
